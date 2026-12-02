@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Belajar C++
 
 Kumpulan latihan dasar C++ (dan sedikit C) yang saya tulis selama belajar. Isinya program-program kecil per topik, jadi tidak ada struktur project yang rumit.
@@ -36,3 +37,7 @@ Di Windows (CMD/PowerShell), jalankan dengan `perkenalan_diri.exe`.
 ## Sumber belajar
 
 Sebagian besar latihan dibuat mengikuti tutorial dan materi pertemuan kuliah/kursus. Tambahkan sumber tutorial yang dipakai di sini.
+=======
+# cpp-fundamentals
+C++ fundamentals practice: variables, control flow, loops, arrays, pointers, and small console projects
+>>>>>>> 16476ebc0e9a55fbdedc20e6658acaef8efe945f
