@@ -1,0 +1,20 @@
+# Hasil kompilasi
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.dll
+
+# File project / IDE
+*.dev
+*.layout
+Makefile.win
+.vscode/
+.vs/
+*.sqlite
+*.log
+
+# Folder lokal (instalasi Dev-C++, library pihak ketiga, arsip, dll.)
+_lokal/
+data/
